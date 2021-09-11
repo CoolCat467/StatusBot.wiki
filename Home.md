@@ -1,0 +1,3 @@
+Welcome to the StatusBot wiki!
+
+Kind of empty at the minute...
